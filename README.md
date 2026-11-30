@@ -1,5 +1,7 @@
 # Lab4 · Cache Lab
 
+[实验报告（PDF）](Lab4-CacheLab-Report.pdf) · 课程驱动本地自测 **110.000 / 110**
+
 **截止时间：2026 年 12 月 11 日 23:59。Part A、Part B、Part C 和 Bonus 均为必做。**
 
 ## 提交内容与方式
@@ -31,4 +33,4 @@ make clean && make
 python3 driver.py -i 你的学号
 ```
 
-总评测覆盖四个部分，自动评测满分 110 分。完整实验规格见 [README.md](README.md)。
+总评测覆盖四个部分，自动评测满分 110 分。完整实验规格见[课程实验文档](https://ics-26fall-fdu.github.io/labs/lab4-cache-lab/)。
